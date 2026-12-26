@@ -1,0 +1,9 @@
+{
+  "slurm_job": "86663",
+  "trajectories": 700,
+  "files": {
+    "contrasts.csv": "98e3d64356a6902f9b6c689f12e6dacc3d7e7a391636ae21216fe78a460b4ee8",
+    "trajectories.csv": "ba2151db8ed2a2db711801c927ff32c0c07d89c35c052d17beb68a06a390ce91"
+  },
+  "original_sha256": "e98d6a09dd77b728aa01470a674d1d35b34a0ba12de53bc995b613f8d54a00e4"
+}

@@ -1,0 +1,20 @@
+{
+  "ogbn-arxiv": {
+    "block-adam": 0.1,
+    "cayley-momentum": 10.0,
+    "cayley-rsgd": 10.0,
+    "exp-momentum": 10.0
+  },
+  "syn-anisotropic-teacher": {
+    "block-adam": 0.01,
+    "cayley-momentum": 0.1,
+    "cayley-rsgd": 0.1,
+    "exp-momentum": 0.1
+  },
+  "syn-rotating-teacher": {
+    "block-adam": 0.01,
+    "cayley-momentum": 0.1,
+    "cayley-rsgd": 0.1,
+    "exp-momentum": 0.1
+  }
+}

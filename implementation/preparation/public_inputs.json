@@ -1,0 +1,102 @@
+{
+  "uci-beijing-air": {
+    "archive": "Data/uci-beijing-air/Origin/uci-501/release.zip",
+    "arrays": {
+      "X": {
+        "dtype": "<f4",
+        "sha256_c_order": "67ba514f68bbaba41b4ed8783dcbd2c77e70d914c79f84eafd2cc8c03f4a4c2b",
+        "shape": [
+          410144,
+          7
+        ]
+      },
+      "period": {
+        "dtype": "<i2",
+        "sha256_c_order": "975d4a51f3754d10970c81549df00a0d61d48ad4c28cf0d142dfa4d87b98b077",
+        "shape": [
+          410144
+        ]
+      },
+      "row_id": {
+        "dtype": "<i8",
+        "sha256_c_order": "fc4068e9cdf63907534563f27ad621b825b9701b9e089a993ca1c171c1fb23b8",
+        "shape": [
+          410144
+        ]
+      },
+      "site": {
+        "dtype": "<i2",
+        "sha256_c_order": "ad7ca2382fd803250e774e24fc10af0f51fefdb5acd8de6bcf1600cca567f225",
+        "shape": [
+          410144
+        ]
+      },
+      "time": {
+        "dtype": "<i8",
+        "sha256_c_order": "09f67cbc3c7c206430ff78b85a25a50e77ba040dbb2addbc19924712ec68ffa3",
+        "shape": [
+          410144
+        ]
+      },
+      "y": {
+        "dtype": "|i1",
+        "sha256_c_order": "cf0f776c3b6ad966a5a9bcc9d2e00ae2e16f99a59b89224f4ee639c02f7102a4",
+        "shape": [
+          410144
+        ]
+      }
+    },
+    "panel_sha256": "a5d94879231b34ee23f5c0a2b8dce14fa64796bea5d930cc7558b4175c8a3158",
+    "raw_sha256": "b04da438b2f331ac0ffd45aebdfec0d20d2367feb5f6948c4b1f7ce1191e33c4"
+  },
+  "uci-gas-drift": {
+    "archive": "Data/uci-gas-drift/Origin/uci-224/release.zip",
+    "arrays": {
+      "X": {
+        "dtype": "<f4",
+        "sha256_c_order": "ea7cfeed07b028f02e262a3ed74ff6c96e02e48ecccc865d47d6c030d56707d4",
+        "shape": [
+          13910,
+          128
+        ]
+      },
+      "period": {
+        "dtype": "<i2",
+        "sha256_c_order": "75829bc99a899e30e85593c225698ff6bd4d96ac40b3a29a6d61c1c76fd3c7c4",
+        "shape": [
+          13910
+        ]
+      },
+      "row_id": {
+        "dtype": "<i8",
+        "sha256_c_order": "d220e8d5c3304f84daa1a247ca0b887834734e03814ab6721476895681a5060b",
+        "shape": [
+          13910
+        ]
+      },
+      "site": {
+        "dtype": "<i2",
+        "sha256_c_order": "51648e239a3c565064afb39c514d5aa4f5b53b3cb2c89885103a72d7eb2b95b8",
+        "shape": [
+          13910
+        ]
+      },
+      "time": {
+        "dtype": "<i8",
+        "sha256_c_order": "172a76db6bd743fce423deba1527ffee092c71e1ce3c3aede44d0c3cfe5aaa78",
+        "shape": [
+          13910
+        ]
+      },
+      "y": {
+        "dtype": "|i1",
+        "sha256_c_order": "2217cc730a129eeeb190926410c31dd2d8a537049f596e077d392d5cbd289b0c",
+        "shape": [
+          13910
+        ]
+      }
+    },
+    "panel_sha256": "56ed1173995106e8e8c532945f7e4321e7ebead6287d26e5a9beefdfdf5b7c8f",
+    "raw_sha256": "91e8f466f202e7a093d657673ce47311c3e90416f7df3057966058961c351fe4"
+  }
+}

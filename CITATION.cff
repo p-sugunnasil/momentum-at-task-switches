@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original sources of any datasets you use."
+type: software
+title: "Should momentum survive a task switch? A controlled study of block-orthogonal classifiers"
+authors:
+  - family-names: Sugunnasil
+    given-names: Prompong
+    orcid: "https://orcid.org/0000-0002-5805-0866"
+    affiliation: "Chiang Mai University"
+version: "1.0.0"
+repository-code: "https://github.com/p-sugunnasil/momentum-at-task-switches"

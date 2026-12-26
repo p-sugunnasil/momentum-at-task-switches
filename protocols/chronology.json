@@ -1,0 +1,62 @@
+{
+  "scope": "Archived protocol identifiers and run times in UTC. Protocol filenames refer to the original records included in the journal supplement.",
+  "events": [
+    {
+      "run": "t3m-full01",
+      "submitted_utc": "2026-11-23T06:16:32.937535+00:00",
+      "start_utc": "2026-11-23T06:16:33+00:00",
+      "end_utc": "2026-11-23T06:18:15+00:00",
+      "protocol_bindings": [
+        {
+          "field": "amendment_sha256",
+          "sha256": "c244841858d9f8079dc760b696c62cb3e7a33bdac4beb0bdb0c30c6021d631a1",
+          "archived_protocol": "02_M1_design_amendment.md"
+        }
+      ]
+    },
+    {
+      "run": "r2M-full01",
+      "submitted_utc": "2026-11-23T06:55:42.907916+00:00",
+      "start_utc": "2026-11-23T06:55:42+00:00",
+      "end_utc": "2026-11-23T06:57:34+00:00",
+      "protocol_bindings": [
+        {
+          "field": "inputs",
+          "sha256": "e6f993f2803f59d7dd3eca2e780c3f3664526a921650f97d8120f82965786af0",
+          "archived_protocol": "03_M2_complete_histories.md"
+        }
+      ]
+    },
+    {
+      "run": "r3M-full01",
+      "submitted_utc": "2026-11-23T07:28:36.333486+00:00",
+      "start_utc": "2026-11-23T07:28:36+00:00",
+      "end_utc": "2026-11-23T07:30:05+00:00",
+      "protocol_bindings": [
+        {
+          "field": "inputs",
+          "sha256": "7f3e04ecc08bff597fffc69643c8ee90da8e51c768d328f7a50da925253be6ec",
+          "archived_protocol": "05_M3_matched_switches.md"
+        }
+      ]
+    },
+    {
+      "run": "r3A-full01",
+      "submitted_utc": "2026-11-23T07:33:13.270589+00:00",
+      "start_utc": "2026-11-23T07:33:13+00:00",
+      "end_utc": "2026-11-23T07:34:22+00:00",
+      "protocol_bindings": [
+        {
+          "field": "parent_inputs",
+          "sha256": "7f3e04ecc08bff597fffc69643c8ee90da8e51c768d328f7a50da925253be6ec",
+          "archived_protocol": "05_M3_matched_switches.md"
+        },
+        {
+          "field": "protocol_sha256",
+          "sha256": "bf42264a531c6e0243e1d6d818211526499463088f12032fc820ab2ede3064e4",
+          "archived_protocol": "06_M3_clock_factorial.md"
+        }
+      ]
+    }
+  ]
+}

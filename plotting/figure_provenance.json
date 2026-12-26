@@ -1,0 +1,28 @@
+{
+  "software": "Matplotlib 3.10.8, NumPy 1.26.4",
+  "pixel_check": "PyMuPDF, two pixels per point, no alpha",
+  "figures": {
+    "matched_boundaries.pdf": {
+      "archived_pdf_sha256": "3b82629b9b87ded41a6c80a95192b8d19ffcfef66ee85d0f816b98dcb35ca93e",
+      "archived_pixels_sha256": "ae4d4f6fb232c38fbd2ea2fbb779fca4f31d7f17151f104dbf311ed1a09a3116",
+      "recreated_pixels_sha256": "ae4d4f6fb232c38fbd2ea2fbb779fca4f31d7f17151f104dbf311ed1a09a3116",
+      "same_pixels": true
+    },
+    "policy_effects.pdf": {
+      "archived_pdf_sha256": "26406a34add0f224c239438c7857a15ffed3574a3b9793800d059d00a3dcec72",
+      "archived_pixels_sha256": "ff22c6d0ac3b8450f2a9466fab275f918a71c233b8abfc6f2a562d5578e2151d",
+      "recreated_pixels_sha256": "ff22c6d0ac3b8450f2a9466fab275f918a71c233b8abfc6f2a562d5578e2151d",
+      "same_pixels": true
+    }
+  },
+  "input_hashes": {
+    "README.md": "7bd87a514ab707a46686213595decab2baccb7a09b78475e0e926620217e0d67",
+    "recreate.py": "717b2bac0ee4b33853285687ee2e0aca2dc56ffd93475d2ce297531490740d7c",
+    "original_code/make_displays.py": "841e93acef6b3a379bc2fd67e6b4ca09f7c1d5fa0d4c366fd692b6d04e4ef305",
+    "original_code/plot_boundaries.py": "9151e3039bfb2b83a59cd7286f398631e2440dd91bf022e3b583e2b9513054cb",
+    "r2/contrasts.csv": "98e3d64356a6902f9b6c689f12e6dacc3d7e7a391636ae21216fe78a460b4ee8",
+    "r2/manifest.json": "025399d8d5295e9483ab04ec3d2eeda57e4ab697e993a0aade8ebe8355c0fc4f",
+    "r2/trajectories.csv": "ba2151db8ed2a2db711801c927ff32c0c07d89c35c052d17beb68a06a390ce91",
+    "r3/switch_effects.csv": "c1fa285240d34de984158f47b83ea11650729a0b88d098980caec68bc4bcea0c"
+  }
+}

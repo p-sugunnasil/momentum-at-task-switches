@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+/Data/
+/reviewer-data/
+/reproduced/
+/new-influence-check/
+/recreated-figures/

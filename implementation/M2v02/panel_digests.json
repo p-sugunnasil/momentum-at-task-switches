@@ -1,0 +1,44 @@
+{
+  "files": {
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver01/panel.npz": {
+      "bytes": 401653,
+      "sha256": "a15462793f912579c808f68bc7620bc93e7184c9596cb388c579ddfbd1d4e486"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver02/panel.npz": {
+      "bytes": 401575,
+      "sha256": "867ad261fe79bccb8da44d9271fd7a3f7a6a360acf2ddb15b0cd5dfeddcea975"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver03/panel.npz": {
+      "bytes": 401149,
+      "sha256": "b8a469c1a88fc9badb859908cd42c5e58855c9b2cc53b5e9352856fba7eaa6e4"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver04/panel.npz": {
+      "bytes": 401497,
+      "sha256": "d7df00ff6d3132b62757b46d051050ed28c34812afc0186d49ef773e980d64c5"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver05/panel.npz": {
+      "bytes": 401551,
+      "sha256": "61e6d95b6b18f2e36e90a9f6285a06dae4caab16f462e9bdd9f1ea34556ad698"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver06/panel.npz": {
+      "bytes": 401740,
+      "sha256": "d4943cd4fc42d83b71d7eb362b9464bbf058700a78842fa7e308014868665cc4"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver07/panel.npz": {
+      "bytes": 401508,
+      "sha256": "5ed2054606cca36f16b1443bc1b87e33f032f5c829c40b8c243c27ba805a0f1b"
+    },
+    "Data/Synthesis/post-switch-teachers/ICLR_methodology/M2-v1/Ver08/panel.npz": {
+      "bytes": 401400,
+      "sha256": "f9628073793e171fb5741a9c142f688db5b45b82b794a94537996d1c393a3517"
+    },
+    "Data/uci-beijing-air/Processed/ICLR_methodology/panel-v1/panel.npz": {
+      "bytes": 3016105,
+      "sha256": "a5d94879231b34ee23f5c0a2b8dce14fa64796bea5d930cc7558b4175c8a3158"
+    },
+    "Data/uci-gas-drift/Processed/ICLR_methodology/panel-v1/panel.npz": {
+      "bytes": 6705743,
+      "sha256": "56ed1173995106e8e8c532945f7e4321e7ebead6287d26e5a9beefdfdf5b7c8f"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "uci-gas-drift": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "uci-beijing-air": {
+    "geom": 0.1,
+    "adam": 0.1
+  },
+  "stationary/5201": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "abrupt/5201": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "gradual/5201": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "recurring/5201": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "nuisance/5201": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "stationary/5202": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "abrupt/5202": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "gradual/5202": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "recurring/5202": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "nuisance/5202": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "stationary/5203": {
+    "geom": 100.0,
+    "adam": 0.1
+  },
+  "abrupt/5203": {
+    "geom": 100.0,
+    "adam": 0.1
+  },
+  "gradual/5203": {
+    "geom": 100.0,
+    "adam": 0.1
+  },
+  "recurring/5203": {
+    "geom": 100.0,
+    "adam": 0.1
+  },
+  "nuisance/5203": {
+    "geom": 100.0,
+    "adam": 0.1
+  },
+  "stationary/5204": {
+    "geom": 0.1,
+    "adam": 0.1
+  },
+  "abrupt/5204": {
+    "geom": 0.1,
+    "adam": 0.1
+  },
+  "gradual/5204": {
+    "geom": 0.1,
+    "adam": 0.1
+  },
+  "recurring/5204": {
+    "geom": 0.1,
+    "adam": 0.1
+  },
+  "nuisance/5204": {
+    "geom": 0.1,
+    "adam": 0.1
+  },
+  "stationary/5205": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "abrupt/5205": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "gradual/5205": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "recurring/5205": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "nuisance/5205": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "stationary/5206": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "abrupt/5206": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "gradual/5206": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "recurring/5206": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "nuisance/5206": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "stationary/5207": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "abrupt/5207": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "gradual/5207": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "recurring/5207": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "nuisance/5207": {
+    "geom": 10.0,
+    "adam": 1.0
+  },
+  "stationary/5208": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "abrupt/5208": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "gradual/5208": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "recurring/5208": {
+    "geom": 1.0,
+    "adam": 0.1
+  },
+  "nuisance/5208": {
+    "geom": 1.0,
+    "adam": 0.1
+  }
+}

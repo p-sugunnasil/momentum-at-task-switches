@@ -1,0 +1,8 @@
+{
+  "archives": {
+    "ogbn-arxiv": "49f85c801589ecdcc52cfaca99693aaea7b8af16a9ac3f41dd85a5f3193fe276",
+    "syn-anisotropic-teacher": "fa2a3fff692b73376850844e86458d5a827ae435ef78b69b7464ac2c9037a032",
+    "syn-rotating-teacher": "d144fca7004c5e41691cf4d1497c57c147a3f51944e5380b03fce0ca52f7ffa1"
+  },
+  "design": "M1"
+}
