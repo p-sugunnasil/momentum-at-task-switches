@@ -1,0 +1,14 @@
+{
+  "uci-gas-drift": {
+    "incoming_mean": 0.010851477367070214,
+    "seed_correlation": 0.29877404050437056
+  },
+  "uci-beijing-air": {
+    "incoming_mean": -0.08921463650901833,
+    "seed_correlation": -0.47574914146954655
+  },
+  "mnist-rotated": {
+    "incoming_mean": -0.012451486079886073,
+    "seed_correlation": -0.3694638542360329
+  }
+}
