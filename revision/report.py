@@ -21,6 +21,7 @@ STREAMS = {
 MARGINS = ("0", "0.1", "0.25", "0.5")
 COLORS = {"carry": "#353535", "reset": "#0072B2", "project:0.5": "#D55E00",
           "direction:0.5": "#009E73", "length:0.5": "#A44986"}
+OPTIMIZER_LABELS = {"sgd": "SGD", "adam": "Adam"}
 LABELS = {"carry": "Carry", "reset": "Reset", "project:0.5": "Project",
           "direction:0.5": "Direction only", "length:0.5": "Length only"}
 
@@ -99,7 +100,7 @@ def graph(curves, diagnostics, figures):
         for policy in ("carry", "reset"):
             series = means.loc[method, policy]
             ax.plot(series.index, series, color=COLORS[policy], ls=linestyle,
-                    label=f"{method.upper()} {policy}", lw=1.2)
+                    label=f"{OPTIMIZER_LABELS[method]} {policy}", lw=1.2)
     ax.set_title("Full-resolution MLP")
     ax.legend(frameon=False, fontsize=7)
     axes[0].legend(frameon=False, fontsize=7)
@@ -180,7 +181,7 @@ def make_tables(estimates, manuscript):
     (manuscript/"revision_margin_rows.tex").write_text("\n".join(lines)+"\n", encoding="utf-8")
     lines = []
     for method in ("sgd", "adam"):
-        lines.append(" & ".join([method.upper(), *(cell("mlp", method, "reset", endpoint=ep)
+        lines.append(" & ".join([OPTIMIZER_LABELS[method], *(cell("mlp", method, "reset", endpoint=ep)
                                 for ep in ("early", "current32", "current128", "previous128"))]) + r" \\")
     (manuscript/"revision_mlp_rows.tex").write_text("\n".join(lines)+"\n", encoding="utf-8")
 
@@ -250,6 +251,6 @@ if __name__ == "__main__":
         raise RuntimeError("Run with Python assertions enabled.")
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", type=Path, default=HERE/"results")
-    parser.add_argument("--manuscript", type=Path, default=HERE.parent/"Manuscript_versions/final/v06")
+    parser.add_argument("--manuscript", type=Path, default=HERE.parent/"Manuscript_versions/final/v07")
     options = parser.parse_args()
     main(options.results, options.manuscript)
